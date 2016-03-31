@@ -68,6 +68,21 @@ joint_trajectory_action only command trajectories to NEKONOTE requested by the c
 
 Please see the [direct teaching example](https://github.com/rt-net/ros_nekonote/blob/indigo-devel/nekonote_examples/src/direct_teaching_ROS.cpp) or [follow_joint_trajectory_action client example](https://github.com/rt-net/ros_nekonote/blob/indigo-devel/nekonote_examples/scripts/follow_joint_trajectory_client.py) for examples of creating a client of these action servers.
 
+### Parameters:
+
+`/follow_joint_trajectory_action_server/goal_time` (double, default: 0.0)  
+The amount of time (in seconds) that the controller is permitted to be late to the goal. If goal_time has passed and the controller still has not reached the final position within the parameters described by `/follow_joint_trajectory_action_server/<joint_name>_goal`, then the goal is aborted.  
+`/follow_joint_trajectory_action_server/<joint_name>_goal` (double, default: -1.0)  
+The maximum final error for `<joint_name>` for the trajectory goal to be considered successful. Negative numbers indicate that there is no constraint. Given in units of joint position (rad). If this constraint is violated, the goal is aborted.  
+`/follow_joint_trajectory_action_server/<joint_name>_trajectory` (double, default: -1.0)  
+The maximum error for `<joint_name>` at any point during execution for the trajectory goal to be considered successful. Negative numbers indicate that there is no constraint. Given in units of joint position (rad). If this constraint is violated, the goal is aborted.  
+
+_Dynamic Reconfigure GUI_ is suggest for use for setting these parameters.
+```sh
+$ rosrun rqt_reconfigure rqt_reconfigure
+```
+Expand the joint trajectory controller's parameters by choosing follow_joint_trajectory_action_server from the left menu. Use the sliders/input fields to specify these parameters dynamically.
+
 ## Flush Motion
 
 You can stop NEKONOTE's current motion and flush the motion queue in NEKONOTE by publishing to a topic:  
