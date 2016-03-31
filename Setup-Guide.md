@@ -1,12 +1,12 @@
 Please follow these steps to install ROS tools for NEKONOTE.
 
-1. Installing ROS
+1. Installing ROS  
   Please follow [ROS Indigo installation instructions](http://wiki.ros.org/indigo/Installation).
 
-2. Setting up ROS Environment
+2. Setting up ROS Environment  
   Please follow [the ROS tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
 
-3. Installing ROS tools for NEKONOTE
+3. Installing ROS tools for NEKONOTE  
   If your catkin workspace is `~/catkin_ws`,
   ```sh
   $ cd ~/catkin_ws/src/
