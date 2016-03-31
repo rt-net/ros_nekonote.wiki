@@ -1,4 +1,15 @@
-Run the whole driver:
+## Requirement
+------
+* You have completed all of the [[Getting Started|Setup-Guide]] instructions.
+
+## Running Programs 
+------
+First, please check your workstation can connect to NEKONOTE using following command:
+```
+$ ping <NEKONOTE IP Address>  # e.g. ping 192.168.1.54
+```
+
+After checking succeeded, run the whole driver:
 ```sh
 $ roslaunch nekonote_driver nekonote_bringup.launch
 ```

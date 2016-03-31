@@ -6,6 +6,9 @@ Please follow these steps to install ROS tools for NEKONOTE.
 2. Setting up ROS Environment  
   Please follow [the ROS tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
 
+3. Setting up NEKONOTE  
+  The firmware of NEKONTE which this package supported is version 1.1 or later. Please update the firmware if your NEKONOTE's firmware version is under 1.1.
+
 3. Installing ROS tools for NEKONOTE  
   If your catkin workspace is `~/catkin_ws`,
   ```sh
