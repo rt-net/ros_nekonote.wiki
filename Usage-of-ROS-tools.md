@@ -1,9 +1,9 @@
 ## Requirement
-------
+
 * You have completed all of the [[Getting Started|Setup-Guide]] instructions.
 
 ## Running Programs 
-------
+
 First, please check your workstation can connect to NEKONOTE using following command:
 ```
 $ ping <NEKONOTE IP Address>  # e.g. ping 192.168.1.54
