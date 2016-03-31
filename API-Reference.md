@@ -53,18 +53,18 @@ You can command target joint angles or torques by publishing to a topic:
 
 Package nekonote_driver provides two types of Joint Trajectory Action. One is called 'joint_trajectory_action' in that package. Its action type is [nekonote_msgs/JointTrajectory Action][nekonote_msgs-JointTrajectoryAction]. The other is called 'follow_joint_trajectory_action'. Its action type is [control_msgs/FollowJointTrajectory Action][control_msgs-FollowJointTrajectoryAction].  
 joint_trajectory_action only command trajectories to NEKONOTE requested by the client, known as a Goal request. It finishes when each trajectory starts. On the other hand, follow_joint_trajectory_action tracks trajectory execution after using joint_trajectory_action to command trajectory. It provides feedback during execution as to progress of the Goal request. 
-+ joint_trajectory_action Server
-`/robot/joint_trajectory_action/cancel`
-`/robot/joint_trajectory_action/feedback`
-`/robot/joint_trajectory_action/goal`
-`/robot/joint_trajectory_action/result`
-`/robot/joint_trajectory_action/status`
-+ follow_joint_trajectory_action Server
-`/robot/follow_joint_trajectory_action/cancel`
-`/robot/follow_joint_trajectory_action/feedback`
-`/robot/follow_joint_trajectory_action/goal`
-`/robot/follow_joint_trajectory_action/result`
-`/robot/follow_joint_trajectory_action/status`
++ joint_trajectory_action Server  
+`/robot/joint_trajectory_action/cancel`  
+`/robot/joint_trajectory_action/feedback`  
+`/robot/joint_trajectory_action/goal`  
+`/robot/joint_trajectory_action/result`  
+`/robot/joint_trajectory_action/status`  
++ follow_joint_trajectory_action Server  
+`/robot/follow_joint_trajectory_action/cancel`  
+`/robot/follow_joint_trajectory_action/feedback`  
+`/robot/follow_joint_trajectory_action/goal`  
+`/robot/follow_joint_trajectory_action/result`  
+`/robot/follow_joint_trajectory_action/status`  
 
 Please see the [direct teaching example](https://github.com/rt-net/ros_nekonote/blob/indigo-devel/nekonote_examples/src/direct_teaching_ROS.cpp) or [follow_joint_trajectory_action client example](https://github.com/rt-net/ros_nekonote/blob/indigo-devel/nekonote_examples/scripts/follow_joint_trajectory_client.py) for examples of creating a client of these action servers.
 
