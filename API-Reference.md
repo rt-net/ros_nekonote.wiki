@@ -23,7 +23,7 @@ If you want to change mode expressly (e.g. you want to fix joints to current ang
 
 ## Motion ID
 
-NEKONOTE issues Motion ID to each motion. 'motion' means a command of target joint angles provided by ROS topic or Joint Trajectory Action.  
+NEKONOTE issues Motion ID to each motion. "motion" means a command of target joint angles provided by ROS topic or Joint Trajectory Action.  
 You can get Motion ID of the latest motion NEKONOTE executed by subscribing to a topic:  
 `/robot/last_motion_id` ([std_msgs/Int64][std_msgs-Int64])
 
@@ -52,7 +52,7 @@ You can command target joint angles or torques by publishing to a topic:
 
 ### Joint Trajectory Action
 
-Package nekonote_driver provides two types of Joint Trajectory Action. One is called 'joint_trajectory_action' in that package. Its action type is [nekonote_msgs/JointTrajectory Action][nekonote_msgs-JointTrajectoryAction]. The other is called 'follow_joint_trajectory_action'. Its action type is [control_msgs/FollowJointTrajectory Action][control_msgs-FollowJointTrajectoryAction].  
+Package nekonote_driver provides two types of Joint Trajectory Action. One is called "joint_trajectory_action" in that package. Its action type is [nekonote_msgs/JointTrajectory Action][nekonote_msgs-JointTrajectoryAction]. The other is called "follow_joint_trajectory_action". Its action type is [control_msgs/FollowJointTrajectory Action][control_msgs-FollowJointTrajectoryAction].  
 joint_trajectory_action only command trajectories to NEKONOTE requested by the client, known as a Goal request. It finishes when each trajectory starts. On the other hand, follow_joint_trajectory_action tracks trajectory execution after using joint_trajectory_action to command trajectory. It provides feedback during execution as to progress of the Goal request. 
 + joint_trajectory_action Server  
 `/robot/joint_trajectory_action/cancel`  
