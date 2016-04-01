@@ -44,7 +44,7 @@ You can get current joint states (position, velocity, and effort) for all joints
 
 You can command target joint angles or torques by publishing to a topic:  
 `/robot/joint_command` ([nekonote_msgs/JointCommand][nekonote_msgs-JointCommand])
-+ Target joint torques are determined by adding desired joint torques in the command and gravity compensation. So you don't have to consider gravity when making the command.
++ *Target joint torques are determined by adding desired joint torques in the command and gravity compensation. So you don't have to consider gravity when making the command.*
 + Constants for each mode are defined in the `JointCommand` message type.
 + Do not set `mode` to other value than POSITION_CONTROL and TORQUE_CONTROL.
 + `time` expresses time(msec) to execute command when mode is POSITION_CONTROL. If mode is TORQUE_CONTROL, this value is ignored.
